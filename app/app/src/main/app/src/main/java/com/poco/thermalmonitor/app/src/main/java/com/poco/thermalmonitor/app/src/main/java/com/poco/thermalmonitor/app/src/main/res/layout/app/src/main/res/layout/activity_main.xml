@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="POCO X8 Pro • Monitor Térmico + HUD"
+            android:textColor="#F7B500"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Dimensity 8500-Ultra • IceLoop 5300mm² • Batería 6500mAh"
+            android:textColor="#8B949E"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TERMISTOR BATERÍA (NTC REAL)"
+            android:textColor="#8B949E"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvBatTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="--.- °C"
+            android:textColor="#38BDF8"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NÚCLEO SOC / GPU"
+            android:textColor="#8B949E"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvCpuTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="--.- °C"
+            android:textColor="#F85149"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SUPERFICIE / CHASIS"
+            android:textColor="#8B949E"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvSkinTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:text="--.- °C"
+            android:textColor="#E6EDF3"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvFpsStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#161B22"
+            android:padding="12dp"
+            android:text="Ligero: 120 FPS  |  WildBoost Máx: 120 FPS"
+            android:textColor="#3FB950"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPrediction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#161B22"
+            android:padding="12dp"
+            android:text="Predicción Bat. (5 min): --.- °C"
+            android:textColor="#F7B500"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvAdvice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#161B22"
+            android:padding="12dp"
+            android:text="Activa el HUD flotante para ver las temperaturas encima de tus juegos."
+            android:textColor="#E6EDF3"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvAiStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#161B22"
+            android:padding="12dp"
+            android:text="Muestras aprendidas: 0 | Factor térmico: 1.00x"
+            android:textColor="#8B949E"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToggleService"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#F7B500"
+            android:text="Activar Ventana Flotante (HUD)"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnResetAi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#21262D"
+            android:text="Reiniciar Memoria Aprendida"
+            android:textColor="#F85149" />
+
+    </LinearLayout>
+</ScrollView>
+
